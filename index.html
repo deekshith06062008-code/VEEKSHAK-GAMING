@@ -3,189 +3,472 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>VEEK SHAK GAMING</title>
+
+<title>ATHLETIX | Fitness & Sports</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
 <style>
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
 }
+
 body {
-    background: #080812;
+    background: #101010;
     color: white;
+    font-family: 'Poppins', sans-serif;
 }
-header {
-    background: #111124;
-    padding: 22px 7%;
+
+/* NAVBAR */
+
+nav {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    border-bottom: 2px solid #a020f0;
+    padding: 22px 8%;
+    background: #151515;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
 }
+
 .logo {
-    color: #c77dff;
-    font-size: 25px;
+    font-family: 'Oswald', sans-serif;
+    font-size: 30px;
+    color: #ff5e00;
     font-weight: bold;
 }
-nav a {
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav ul li a {
     color: white;
     text-decoration: none;
-    margin-left: 22px;
+    transition: .3s;
 }
+
+nav ul li a:hover {
+    color: #ff5e00;
+}
+
+/* HERO SECTION */
+
 .hero {
-    text-align: center;
-    padding: 110px 20px;
-    background: linear-gradient(135deg,#16002b,#09091b,#001b35);
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    padding: 60px 8%;
+    background:
+    linear-gradient(90deg, rgba(0,0,0,.9), rgba(0,0,0,.3)),
+    url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1600')
+    center/cover;
 }
+
+.hero-content {
+    max-width: 650px;
+    animation: slide 1s ease;
+}
+
 .hero h1 {
-    font-size: 48px;
-    color: #d58cff;
-    margin-bottom: 18px;
+    font-family: 'Oswald', sans-serif;
+    font-size: clamp(55px, 8vw, 95px);
+    line-height: 1.1;
+    text-transform: uppercase;
 }
+
+.hero h1 span {
+    color: #ff5e00;
+}
+
 .hero p {
-    color: #ccc;
-    font-size: 18px;
-    margin-bottom: 30px;
+    margin: 25px 0;
+    color: #ddd;
+    font-size: 17px;
 }
+
 .btn {
     display: inline-block;
-    background: #a020f0;
+    padding: 14px 35px;
+    background: #ff5e00;
     color: white;
-    padding: 14px 30px;
-    border-radius: 8px;
     text-decoration: none;
     font-weight: bold;
+    transition: .3s;
+    border-radius: 4px;
 }
+
+.btn:hover {
+    background: white;
+    color: #ff5e00;
+    transform: translateY(-4px);
+}
+
+/* SECTIONS */
+
 section {
-    padding: 60px 8%;
+    padding: 85px 8%;
 }
-h2 {
+
+.section-title {
     text-align: center;
-    color: #c77dff;
-    font-size: 30px;
-    margin-bottom: 35px;
+    font-family: 'Oswald', sans-serif;
+    font-size: 45px;
+    margin-bottom: 45px;
 }
-.games {
+
+.section-title span {
+    color: #ff5e00;
+}
+
+/* ABOUT */
+
+.about {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.about img {
+    width: 100%;
+    max-width: 480px;
+    border-radius: 10px;
+}
+
+.about-text {
+    flex: 1;
+    min-width: 250px;
+}
+
+.about-text h2 {
+    font-family: 'Oswald';
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.about-text p {
+    color: #bbb;
+    line-height: 1.9;
+}
+
+/* SERVICES */
+
+.services {
+    background: #181818;
+}
+
+.cards {
     display: grid;
-    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
     gap: 25px;
 }
+
 .card {
-    background: #17172b;
-    border: 1px solid #6820a0;
-    padding: 30px 20px;
+    background: #242424;
+    padding: 35px 25px;
     text-align: center;
-    border-radius: 14px;
-    transition: 0.3s;
+    border-bottom: 4px solid #ff5e00;
+    transition: .4s;
+    border-radius: 8px;
 }
+
 .card:hover {
-    transform: translateY(-8px);
-    box-shadow: 0 0 20px #a020f0;
+    transform: translateY(-10px);
+    background: #303030;
 }
-.card .icon {
-    font-size: 48px;
-    margin-bottom: 15px;
-}
+
 .card h3 {
-    margin-bottom: 12px;
-    color: #d58cff;
+    color: #ff5e00;
+    font-size: 23px;
+    margin: 18px 0;
 }
+
 .card p {
     color: #bbb;
-    line-height: 1.5;
+    line-height: 1.7;
 }
-.about {
-    background: #111124;
+
+.icon {
+    font-size: 45px;
+}
+
+/* GALLERY */
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 8px;
+    transition: .4s;
+}
+
+.gallery img:hover {
+    transform: scale(1.04);
+}
+
+/* MEMBERSHIP */
+
+.membership {
+    background: #181818;
     text-align: center;
 }
-.about p {
-    color: #ccc;
-    line-height: 1.8;
-    max-width: 700px;
-    margin: auto;
+
+.price {
+    font-size: 45px;
+    color: #ff5e00;
+    font-family: 'Oswald';
+    margin: 20px;
 }
+
+/* CONTACT */
+
+.contact {
+    text-align: center;
+}
+
+.contact p {
+    color: #bbb;
+    margin: 15px;
+}
+
 footer {
+    background: #080808;
     text-align: center;
     padding: 25px;
-    background: #05050c;
-    color: #999;
+    color: #aaa;
 }
-@media(max-width:600px) {
-    header {
+
+footer span {
+    color: #ff5e00;
+}
+
+/* ANIMATION */
+
+@keyframes slide {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* MOBILE */
+
+@media(max-width: 768px) {
+
+    nav {
         flex-direction: column;
         gap: 15px;
     }
-    nav a {
-        margin: 0 7px;
-        font-size: 13px;
+
+    nav ul {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
     }
+
+    .hero {
+        min-height: 75vh;
+    }
+
     .hero h1 {
-        font-size: 34px;
+        font-size: 55px;
+    }
+
+    .section-title {
+        font-size: 35px;
     }
 }
+
 </style>
 </head>
+
 <body>
-<header>
-    <div class="logo">🎮 VEEK SHAK GAMING</div>
-    <nav>
-        <a href="#home">Home</a>
-        <a href="#games">Games</a>
-        <a href="#about">About</a>
-    </nav>
-</header>
+
+<!-- NAVBAR -->
+
+<nav>
+    <div class="logo">ATHLETIX.</div>
+
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Training</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- HERO -->
+
 <div class="hero" id="home">
-    <h1>WELCOME TO VEEK SHAK GAMING</h1>
-    <p>ENTER THE WORLD OF GAMING. EXPLORE. PLAY. CONQUER.</p>
-    <a href="#games" class="btn">EXPLORE GAMES</a>
+
+    <div class="hero-content">
+
+        <h1>
+            PUSH YOUR<br>
+            <span>LIMITS.</span><br>
+            OWN YOUR<br>
+            JOURNEY.
+        </h1>
+
+        <p>
+            Build strength, improve performance and discover
+            your potential with ATHLETIX.
+        </p>
+
+        <a href="#services" class="btn">EXPLORE MORE →</a>
+
+    </div>
+
 </div>
-<section id="games">
-    <h2>🔥 POPULAR GAMES</h2>
-<div class="games">
-    <div class="card">
-        <div class="icon">🔫</div>
-        <h3>BGMI</h3>
-        <p>Experience exciting battle royale action.</p>
+
+<!-- ABOUT -->
+
+<section id="about">
+
+    <div class="about">
+
+        <img src="https://images.unsplash.com/photo-1534258936925-c58bed479fcb?w=900" alt="Athletic training">
+
+        <div class="about-text">
+
+            <h2>WE BUILD <span style="color:#ff5e00">CHAMPIONS</span></h2>
+
+            <p>
+                Welcome to ATHLETIX, a modern fitness and sports
+                platform dedicated to athletic performance,
+                discipline and healthy living.
+
+                <br><br>
+
+                Whether you love strength training, running,
+                sports or fitness, our goal is to inspire you
+                to stay active and keep improving.
+            </p>
+
+        </div>
+
     </div>
-    <div class="card">
-        <div class="icon">🚗</div>
-        <h3>GTA V</h3>
-        <p>Explore an exciting open-world adventure.</p>
-    </div>
-    <div class="card">
-        <div class="icon">🎯</div>
-        <h3>FREE FIRE</h3>
-        <p>Enjoy fast-paced survival gameplay.</p>
-    </div>
-    <div class="card">
-        <div class="icon">⚔️</div>
-        <h3>MINECRAFT</h3>
-        <p>Build, create and explore new worlds.</p>
-    </div>
-    <div class="card">
-        <div class="icon">🏎‍🟀</div>
-        <h3>ASPHALT 9</h3>
-        <p>Enjoy thrilling racing adventures.</p>
-    </div>
-    <div class="card">
-        <div class="icon">👑</div>
-        <h3>CALL OF DUTY</h3>
-        <p>Discover an action-packed gaming experience.</p>
-    </div>
-</div>
+
 </section>
-<section class="about" id="about">
-    <h2>ABOUT VEEK SHAK GAMING</h2>
-    <p>
-        Welcome to Veek Shak Gaming!
-        Your destination for discovering popular games,
-        exploring gaming adventures and enjoying the
-        exciting world of gaming.
+
+<!-- SERVICES -->
+
+<section class="services" id="services">
+
+    <h2 class="section-title">OUR <span>TRAINING</span></h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <div class="icon">🏋️</div>
+            <h3>STRENGTH TRAINING</h3>
+            <p>Develop strength, fitness and overall physical performance.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🏃</div>
+            <h3>ATHLETICS</h3>
+            <p>Improve running, movement and sports performance.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">⚡</div>
+            <h3>FITNESS</h3>
+            <p>Build healthy habits through regular physical activity.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🥇</div>
+            <h3>SPORTS</h3>
+            <p>Explore sports and develop teamwork and discipline.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- GALLERY -->
+
+<section id="gallery">
+
+    <h2 class="section-title">ATHLETIC <span>GALLERY</span></h2>
+
+    <div class="gallery">
+
+        <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=600" alt="Fitness training">
+
+        <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=600" alt="Gym">
+
+        <img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?w=600" alt="Running">
+
+        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=600" alt="Athletic exercise">
+
+    </div>
+
+</section>
+
+<!-- MEMBERSHIP -->
+
+<section class="membership">
+
+    <h2 class="section-title">START YOUR <span>JOURNEY</span></h2>
+
+    <h3>YOUR GOALS. YOUR EFFORT. YOUR PROGRESS.</h3>
+
+    <p style="color:#aaa;margin:20px;">
+        Every great achievement starts with one step.
     </p>
+
+    <a href="#contact" class="btn">JOIN OUR COMMUNITY</a>
+
 </section>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+    <h2 class="section-title">GET IN <span>TOUCH</span></h2>
+
+    <p>Want to know more about ATHLETIX?</p>
+
+    <p>Connect with our athletic community.</p>
+
+    <a href="mailto:yourmail@example.com" class="btn">
+        CONTACT US
+    </a>
+
+</section>
+
+<!-- FOOTER -->
+
 <footer>
-    <p>© 2026 VEEK SHAK GAMING | ALL RIGHTS RESERVED</p>
+
+    <h2>ATHLETIX<span>.</span></h2>
+
+    <p>© 2026 ATHLETIX. All Rights Reserved.</p>
+
+    <p>Stay Active. Stay Strong. Stay Inspired.</p>
+
 </footer>
+
 </body>
 </html>
